@@ -331,8 +331,8 @@ class NetbatchViewerGUI:
             new_columns['Design'] = self.df['CA_design']
         if 'Task' in self.df.columns:
             new_columns['TaskName'] = self.df['Task']
-        if 'CA_stage' in self.df.columns:
-            new_columns['Stage'] = self.df['CA_stage']
+        if 'CA_stagename' in self.df.columns:
+            new_columns['Stage'] = self.df['CA_stagename']
         if 'CA_nb_class' in self.df.columns:
             new_columns['NBClass'] = self.df['CA_nb_class']
         if 'CA_nb_qslot' in self.df.columns:
